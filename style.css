@@ -1,0 +1,40 @@
+/* Mêmes couleurs que l'app. Aucune police ni ressource externe : la page ne
+   contacte aucun autre site que celui qui l'héberge. */
+:root {
+  --fond: #F7F3EA;
+  --surface: #FFFDF8;
+  --texte: #1F2A24;
+  --secondaire: #6B7268;
+  --vert: #2F5D46;
+  --pale: #DCE8DF;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 32px 22px 56px; }
+h1, h2, .marque { font-family: "New York", ui-serif, Georgia, serif; }
+.marque {
+  display: inline-flex; align-items: center; gap: 12px;
+  color: var(--texte); text-decoration: none; font-weight: 700; font-size: 20px;
+}
+.marque img { border-radius: 11px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 24px 0 4px; }
+h2 { font-size: 22px; line-height: 1.3; margin: 0 0 8px; color: var(--vert); }
+.maj { color: var(--secondaire); font-size: 15px; margin: 0; }
+.chapeau { font-size: 19px; margin: 24px 0; }
+section {
+  background: var(--surface); border-radius: 20px; padding: 20px 22px; margin: 14px 0;
+}
+section p { margin: 0 0 10px; }
+section p:last-child, section ul:last-child { margin-bottom: 0; }
+ul { padding-left: 20px; margin: 0 0 10px; }
+li { margin: 4px 0; }
+a { color: var(--vert); }
+.encadre { background: var(--pale); }
+footer { margin-top: 28px; text-align: center; font-size: 15px; color: var(--secondaire); }
+footer a { margin: 0 8px; }
